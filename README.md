@@ -16,7 +16,7 @@ More at [lucasarango.space](https://www.lucasarango.space/) · ask my résumé q
 - **[pantry-pulse](https://github.com/aranlucas/pantry-pulse)** — RFID pantry station with a Cloudflare D1 inventory and MCP tools.
 
 #### 📦 Libraries & tooling
-- **[react-hook-form-mantine](https://github.com/aranlucas/react-hook-form-mantine)** — React Hook Form bindings for every Mantine input. ⭐ 100+
+- **[react-hook-form-mantine](https://github.com/aranlucas/react-hook-form-mantine)** — React Hook Form bindings for every Mantine input.
 - **[oxforge](https://github.com/aranlucas/oxforge)** — Strict, opinionated Oxlint + Oxfmt presets. No slop.
 - **[resume-template](https://github.com/aranlucas/resume-template)** — JSON Resume → ATS-friendly LaTeX/PDF, with a reusable GitHub Action.
 
