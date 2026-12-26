@@ -15,7 +15,9 @@ Open the profile and browse the project sections.
 Preconditions: Doctor passed for this run and the evidence folder is writable.
 
 ```sh
-[ "$CHECKED" = "$RUN" ] && python3 - "$EVIDENCE/page.html" <<'PY'
+check_profile() {
+  [ -n "$CHECKED" ] && [ "$CHECKED" = "$RUN" ] && doctor || return 1
+  python3 -I - "$EVIDENCE/page.html" <<'PY' || return 1
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 import sys
@@ -29,7 +31,10 @@ assert len(sections) >= 4 and links
 assert all(urlparse(u).scheme == "https" and urlparse(u).hostname for u in links)
 print(len(sections), "sections,", len(links), "HTTPS links")
 PY
-curl -s -o /dev/null -w '%{http_code}\n' "$URL/.git/config"
+  result=$(curl -q --noproxy '*' -m 10 -sS -o /dev/null -w '%{http_code}' "$URL/.git/config") &&
+    echo "$result" && [ "$result" = 404 ]
+}
+check_profile
 ```
 
 Expect four sections, HTTPS links and a 404 for the Git metadata path.
