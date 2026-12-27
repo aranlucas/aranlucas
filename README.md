@@ -1,29 +1,38 @@
-### Hi, I'm Lucas 👋
+# Hi, I’m Lucas Arango
 
-Seattle engineer building agent tooling, MCP servers, small hardware, and the occasional browser game.
-More at [lucasarango.space](https://www.lucasarango.space/) · ask my résumé questions at [hire-lucas.vercel.app](https://hire-lucas.vercel.app/).
+I’m a software engineer in Seattle. I build tools for working with AI agents, experiment with hardware, and make small games.
 
-#### 🤖 Agents & MCP
-- **[multiplayer-chat](https://github.com/aranlucas/multiplayer-chat)** — Relay: multiplayer coding-agent rooms. Share a link, steer or queue the agent together, review diffs, ship a PR. Cloudflare Durable Objects + OpenCode.
-- **[system-design-companion](https://github.com/aranlucas/system-design-companion)** — Real-time Excalidraw whiteboard where candidates, interviewers, and MCP agents design systems together.
-- **[pr-bot](https://github.com/aranlucas/pr-bot)** — Eve agent on Vercel that reviews PRs, commits localized fixes, and merges eligible changes.
-- **[ai-shopping-mcp](https://github.com/aranlucas/ai-shopping-mcp)** — OAuth-protected Kroger/QFC MCP: product and deal search, pantry, lists, reviewed cart adds.
-- **[agents](https://github.com/aranlucas/agents)** — Go gateway for task-focused agents on Google's ADK with AG-UI endpoints and SQLite.
+[Portfolio and writing](https://lucasarango.space/) · [Ask about my work](https://resume.lucasarango.space/) · [Project films](https://reels.lucasarango.space/)
 
-#### 🔌 Hardware
-- **[keyboard-studio](https://github.com/aranlucas/keyboard-studio)** — Native SwiftUI configurator and Codex status deck for SayoDevice O2L V2 pads over IOKit HID.
-- **[pediatric-interviewer-esp32](https://github.com/aranlucas/pediatric-interviewer-esp32)** — A grumpy cat on an ESP32-S3 that grills you on pediatric-dentistry oral boards.
-- **[pantry-pulse](https://github.com/aranlucas/pantry-pulse)** — RFID pantry station with a Cloudflare D1 inventory and MCP tools.
+![A ferry crosses Elliott Bay below the Seattle skyline and Mount Rainier.](docs/images/seattle.jpg)
 
-#### 📦 Libraries & tooling
-- **[react-hook-form-mantine](https://github.com/aranlucas/react-hook-form-mantine)** — React Hook Form bindings for every Mantine input.
-- **[oxforge](https://github.com/aranlucas/oxforge)** — Strict, opinionated Oxlint + Oxfmt presets. No slop.
-- **[resume-template](https://github.com/aranlucas/resume-template)** — JSON Resume → ATS-friendly LaTeX/PDF, with a reusable GitHub Action.
+## Agents and MCP
 
-#### 🎮 Small games
-- **[delivery-dash](https://github.com/aranlucas/delivery-dash)** — Multiplayer 3D coastal delivery racing for up to eight friends (React Three Fiber).
-- **[lanternwake](https://github.com/aranlucas/lanternwake)** — A quiet time-loop puzzle where your past selves become your company.
-- **[elsewhere-by-post](https://github.com/aranlucas/elsewhere-by-post)** — An impossible postcard map. [Play it](https://elsewhere-by-post.aranlucas.workers.dev).
-- **[starling-orbital-salvage](https://github.com/aranlucas/starling-orbital-salvage)** — Godot arcade salvage across orbital sectors.
+- [Relay](https://relay.lucasarango.space/) gives a group one coding session. Queue instructions, review diffs and work on a pull request together. [Source](https://github.com/aranlucas/multiplayer-chat)
+- [System Design Companion](https://design.lucasarango.space/) lets an agent read and edit the architecture diagram I’m drawing. [Source](https://github.com/aranlucas/system-design-companion)
+- [Grocery Shopping MCP](https://github.com/aranlucas/grocery-shopping-mcp) checks my pantry, finds Kroger and QFC deals, and puts a list I’ve reviewed into my cart.
+- [Agents](https://github.com/aranlucas/agents) serves travel, grocery and wellness workflows to my mobile apps through a Go gateway.
+- [PR Bot](https://github.com/aranlucas/pr-bot) reviews pull requests, makes small fixes and merges eligible changes.
 
-<sub>TypeScript · Go · Swift · C++ · Cloudflare Workers · Vercel · MCP</sub>
+## Hardware
+
+- [Keyboard Studio](https://github.com/aranlucas/keyboard-studio) configures SayoDevice O2L V2 keypads and displays Codex status on macOS.
+- [Pediatric interviewer](https://github.com/aranlucas/pediatric-interviewer-esp32) puts a grumpy oral-board examiner on an ESP32-S3.
+- [Pantry Pulse](https://github.com/aranlucas/pantry-pulse) tracks pantry inventory with RFID tags, Cloudflare D1 and MCP tools.
+
+## Libraries and tools
+
+- [React Hook Form Mantine](https://github.com/aranlucas/react-hook-form-mantine) connects Mantine inputs to React Hook Form. [Try a form](https://aranlucas.github.io/react-hook-form-mantine/).
+- [Oxforge](https://github.com/aranlucas/oxforge) packages the Oxlint and Oxfmt settings I use across repositories.
+- [Resume Template](https://github.com/aranlucas/resume-template) turns JSON Resume data into LaTeX and PDF, locally or with a GitHub Action.
+
+## Games
+
+| Play | What to try | Source |
+| --- | --- | --- |
+| [Dash Rush](https://delivery.lucasarango.space/) | Race friends through a coastal city. | [Code](https://github.com/aranlucas/delivery-dash) |
+| [Lanternwake](https://lanternwake.lucasarango.space/) | Rewind a walk and let your past self hold the gate. | [Code](https://github.com/aranlucas/lanternwake) |
+| [Elsewhere, by Post](https://post.lucasarango.space/) | Swap postcards to deliver a letter. | [Code](https://github.com/aranlucas/elsewhere-by-post) |
+| [Pocket Park](https://park.lucasarango.space/) | Launch a puck through three rings. | [Code](https://github.com/aranlucas/pocket-park) |
+| [Spoonworld](https://spoonworld.lucasarango.space/) | Grow a tiny ecosystem in a bowl. | [Code](https://github.com/aranlucas/spoonworld) |
+| [Starling: Deep Orbit](https://github.com/aranlucas/starling-orbital-salvage/releases) | Recover energy cores and rebuild an orbital station in Godot. | [Code](https://github.com/aranlucas/starling-orbital-salvage) |
