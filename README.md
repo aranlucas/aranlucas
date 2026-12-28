@@ -10,7 +10,7 @@ I’m a software engineer in Seattle. I build tools for working with AI agents, 
 
 - [Relay](https://relay.lucasarango.space/) gives a group one coding session. Queue instructions, review diffs and work on a pull request together. [Source](https://github.com/aranlucas/multiplayer-chat)
 - [System Design Companion](https://design.lucasarango.space/) lets an agent read and edit the architecture diagram I’m drawing. [Source](https://github.com/aranlucas/system-design-companion)
-- [Grocery Shopping MCP](https://github.com/aranlucas/grocery-shopping-mcp) checks my pantry, finds Kroger and QFC deals, and puts a list I’ve reviewed into my cart.
+- [Grocery Shopping MCP](https://github.com/aranlucas/grocery-mcp) checks my pantry, finds Kroger and QFC deals, and puts a list I’ve reviewed into my cart.
 - [Agents](https://github.com/aranlucas/agents) serves travel, grocery and wellness workflows to my mobile apps through a Go gateway.
 - [PR Bot](https://github.com/aranlucas/pr-bot) reviews pull requests, makes small fixes and merges eligible changes.
 

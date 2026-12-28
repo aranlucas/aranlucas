@@ -24,10 +24,11 @@ import sys
 class Profile(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag == "a": links.append(dict(attrs)["href"])
-        if tag == "h4": sections.append(tag)
+        if tag == "h2": sections.append(tag)
 links, sections = [], []
 Profile().feed(open(sys.argv[1]).read())
 assert len(sections) >= 4 and links
+assert "https://github.com/aranlucas/grocery-mcp" in links, "Check the Grocery Shopping MCP destination"
 assert all(urlparse(u).scheme == "https" and urlparse(u).hostname for u in links)
 print(len(sections), "sections,", len(links), "HTTPS links")
 PY
@@ -37,7 +38,7 @@ PY
 check_profile
 ```
 
-Expect four sections, HTTPS links and a 404 for the Git metadata path.
+Expect four sections, HTTPS links including the current Grocery Shopping MCP repository and a 404 for the Git metadata path.
 
 ## Gotchas
 
